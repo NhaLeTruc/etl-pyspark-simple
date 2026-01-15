@@ -6,6 +6,8 @@
 superset_data/
 mariadb-data/
 minio-data/
+spark/apps/
+spark/logs/
 
 # Logs
 **/*.log

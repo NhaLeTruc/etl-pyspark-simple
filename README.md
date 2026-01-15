@@ -15,9 +15,11 @@ Template for typical data engineer's local development works. Containerized loca
 
 >**NOTE:** the following workflow was tested on a **Debian 12 machine.**
 
-Follow `.env.sample` template and fill sensitive information for your docker environment.
+1. Follow `.env.sample` template and fill sensitive information for your docker environment.
 
-Then follow these commands to quickly setup and run the spark applications in `apps/`
+2. Login into postgres-metadata using pgAdmin and create a database named "dvdrental"
+
+3. Then follow these commands to quickly setup and run the spark applications in `apps/`
 
 ```bash
 # Compose docker local development environment

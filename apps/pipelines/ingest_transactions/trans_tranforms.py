@@ -62,6 +62,7 @@ def extracts_bronze_transactions(
 
     return res_df.withColumn("partition_date", to_date(col("rental_date")))
 
+
 def transforms_silver_transactions(
     df: DataFrame,
     report_dt: str,
@@ -82,7 +83,6 @@ def transforms_silver_transactions(
             .where(regexp_replace(col("title"), "\\s+", "").rlike("^[a-zA-Z0-9]{3,60}$")) \
             .select([col(c).cast("string") for c in df.columns]) \
             .withColumn("report_date", lit(report_dt)) \
-
 
 
 def transforms_gold_transactions(
